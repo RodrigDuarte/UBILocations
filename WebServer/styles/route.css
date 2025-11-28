@@ -1,0 +1,168 @@
+@import url('https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css');
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    width: 100%;
+    max-width: 1000px;
+
+    margin: auto;
+    box-sizing: border-box;
+}
+
+.content {
+    width: 90%;
+    margin: auto;
+}
+
+
+/*********************************** Header **********************************/
+
+.header {
+    width: 100%;
+    height: fit-content;
+
+    overflow: hidden;
+
+    background-color: #0c2240;
+    color: #FFFFFF;
+
+    border-radius: 0px 0px 10px 10px;
+}
+
+.header h1 {
+    width: 100%;
+    margin: 0;
+    padding: 10px 0px;
+    text-align: center;
+}
+
+.search_box {
+    width: 100%;
+    margin: 0;
+
+    border-radius: 0px 0px 10px 10px;
+}
+
+.search_box input{
+    width: 100%;
+    padding: 10px;
+
+    color: #FFFFFF;
+
+    font-size: 17px;
+
+    background-color: #102e57;
+
+    border: 1px solid #0c2240;
+    border-radius: 5px;
+    outline: none;
+}
+
+.search_box input::placeholder {
+    color: #FFFFFF;
+}
+
+.search_box ul {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    background-color: #0c2240;
+    list-style-type: none;
+    border-radius: 5px;
+    box-shadow: 0px 8px 16px 0px #00000033;
+    padding: 0;
+
+    margin-top: 5px;
+    margin-left: 5px;
+    border-radius: 5px;
+}
+
+.search_box li {
+    order: 1;
+
+    margin: 0;
+
+    border-bottom: 1px solid #3B4057;
+    border-radius: 5px;
+
+    background-color: #0c2240;
+}
+
+.search_box li:hover {
+    background-color: #102e57;
+}
+
+.search_box li a {
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+.search_box li a span {
+    display: block;
+    width: max-content;
+    height: max-content;
+    padding: 10px;
+    top:0;
+    left: 0;
+}
+
+/******************************** Content *********************************/
+
+.pair{
+    width: 100%;
+    height: fit-content;
+
+    margin: 10px 0px;
+}
+
+/******************************** Gallery *********************************/
+
+.holder {
+    display: flex;
+
+    width: 100%;
+
+    margin: 0;
+    padding: 0;
+
+    font-size: 17px;
+}
+
+div.gallery {
+    margin: 5px;
+}
+
+div.gallery img {
+    width: 100%;
+    height: auto;
+
+    border-radius: 5px;
+}
+
+.responsive {
+    padding: 0 6px;
+    float: left;
+    width: 100%;
+
+    box-sizing: border-box;
+}
+
+@media only screen and (max-width: 700px) {
+    .responsive {
+        width: 100%;
+        margin: 6px 0;
+    }
+}
+
+@media only screen and (max-width: 500px) {
+    .responsive {
+        width: 100%;
+    }
+}
+
+.clearfix:after {
+    content: "";
+    display: table;
+    clear: both;
+}

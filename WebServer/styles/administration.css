@@ -1,0 +1,47 @@
+/********************************* User List *********************************/
+
+.admin_list {
+    display: flex;
+    flex-direction: column;
+}
+
+.admin_list_item {
+    background-color: #0c2240;
+    color: #FFFFFF;
+    font-size: 20px;
+    padding: 10px;
+    border-bottom: 1px solid #3B4057;
+}
+
+.admin_list_item:last-of-type {
+    border-radius: 0px 0px 10px 10px;
+}
+
+.admin_list_item:first-of-type {
+    border-radius: 10px 10px 0px 0px;
+}
+
+.admin_list_item:only-child {
+    border-radius: 10px;
+}
+
+.admin_list_item span {
+    display: flex;
+    flex-direction: horizontal;
+    justify-content: space-between;
+}
+
+.admin_list_item p {
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.admin_list_item form {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}

@@ -1,0 +1,354 @@
+/************************************ Main ***********************************/
+
+td {
+    border: 1px solid black;
+    padding: 5px;
+}
+
+/****************************** Location Editor ******************************/
+
+.edit_location {
+    margin: 0 auto 0 auto;
+    padding: 10px;
+    list-style: none;
+    background-color: #0c2240;
+    color: #ffffff;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.edit_location form {
+    width: 100%;
+    height: fit-content;
+}
+
+.edit_location label {
+    font-size: 18px;
+}
+
+.edit_location input[type=text] {
+    background-color: #0c2240;
+    color: #ffffff;
+
+    width: 100%;
+    height: 30px;
+    padding: 5px;
+    margin: 5px 0px 5px 0px;
+
+    font-size: 17px;
+
+    border: 1px solid #ffffff;
+    border-radius: 5px;
+}
+
+.edit_location textarea {
+    background-color: #0c2240;
+    color: #ffffff;
+
+    resize: vertical;
+
+    width: 100%;
+    height: fit-content;
+    min-height: 30px;
+    padding: 5px 5px 0px 5px;
+    margin: 5px 0px 5px 0px;
+
+    font-family: inherit;
+    font-size: 17px;
+
+    border: 1px solid #ffffff;
+    border-radius: 5px;
+}
+
+.edit_location span {
+    width: 100%;
+    margin: 5px 0px 5px 0px;
+}
+
+.edit_location input[type=submit] {
+    margin-left: auto;
+
+    color: #0c2240;
+    background: #ffffff;
+
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px 5px 10px;
+
+    font-size: 18px;
+
+    cursor: pointer;
+}
+
+.image input[type=file]::file-selector-button {
+    margin-right: 20px;
+    border: none;
+    background: #0c2240;
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: #ffffff;
+    cursor: pointer;
+    transition: background .2s ease-in-out;
+}
+
+.image input[type=file]::file-selector-button:hover {
+    background: #121a31;
+}
+
+.add_image {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.add_image span {
+    display: block;
+    width: 100%;
+}
+
+.add_image input[type=submit] {
+    margin-left: auto;
+    border: none;
+    background: #0c2240;
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: #ffffff;
+    cursor: pointer;
+    transition: background .2s ease-in-out;
+}
+
+.add_image input[type=submit]:hover {
+    background: #121a31;
+}
+
+/********************************** QR code **********************************/
+
+.qr_code {
+    background-color: #0c2240;
+    color: #ffffff;
+
+    width: fit-content;
+    height: fit-content;
+
+    margin: 10px auto 10px auto;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.qr_code img {
+    border-radius: 5px;
+}
+
+.qr_code button {
+    margin-left: auto;
+    color: #0c2240;
+    background: #ffffff;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px 5px 10px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.qr_code button:hover {
+    background: #E9E9E9;
+}
+
+/************************************ Form ***********************************/
+
+form.connection {
+    margin: 0 auto;
+    padding: 10px;
+    list-style: none;
+    background-color: #0c2240;
+    color: #ffffff;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+img.swap {
+    width: 20px;
+    height: 20px;
+
+    cursor: pointer;
+
+    filter: invert(100%);
+}
+
+.rotate {
+    transform: rotate(-180deg);
+    -webkit-transform: rotate(-180deg);
+    -moz-transform: rotate(-180deg);
+    -o-transform: rotate(-180deg);
+    -ms-transform: rotate(-180deg);
+
+    transition: .2s;
+}
+
+.connection label {
+    width: 100%;
+    margin-right: auto;
+}
+
+.connection table {
+    margin: auto;
+}
+
+.connection tr, .connection td {
+    border: none;
+
+    text-align: center;
+}
+
+.connection p {
+    color: #ffffff;
+}
+
+.connection th:first-of-type,
+.connection th:last-of-type {
+    border-bottom: 1px solid #ffffff;
+}
+
+.connection select {
+    width: 100%;
+    height: 100%;
+    border: 1px solid #ffffff;
+    border-radius: 5px;
+    background-color: #0c2240;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.connection textarea {
+    background-color: #0c2240;
+    color: #ffffff;
+
+    resize: vertical;
+
+    width: 100%;
+    height: fit-content;
+    min-height: 30px;
+    padding: 5px 5px 0px 5px;
+    margin: 5px 0px 5px 0px;
+
+    font-family: inherit;
+    font-size: 17px;
+
+    border: 1px solid #ffffff;
+    border-radius: 5px;
+}
+
+.connection input[type=number] {
+    color: #ffffff;
+    background: #0c2240;
+
+    border: solid 1px #ffffff;
+    border-radius: 5px;
+    padding: 5px 10px 5px 10px;
+    margin: 5px 0px 5px 0px;
+
+    appearance: textfield;
+}
+
+.connection input[type=reset] {
+    margin-left: auto;
+
+    color: #0c2240;
+    background: #ffffff;
+
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px 5px 10px;
+
+    font-size: 18px;
+
+    cursor: pointer;
+}
+
+.connection input[type=reset]:hover {
+    background: #E9E9E9;
+}
+
+.connection input[type=submit] {
+    margin-left: 10px;
+
+    color: #0c2240;
+    background: #ffffff;
+
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px 5px 10px;
+
+    font-size: 18px;
+
+    cursor: pointer;
+}
+
+.connection input[type=submit]:hover {
+    background: #E9E9E9;
+}
+
+.connection input[type=file]::file-selector-button {
+    margin-right: 20px;
+    border: none;
+    background: #ffffff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: #0c2240;
+    cursor: pointer;
+    transition: background .2s ease-in-out;
+}
+
+.connection input[type=file]::file-selector-button:hover {
+    background: #E9E9E9;
+}
+
+.connection span {
+    width: 100%;
+    margin: 5px 0px 5px 0px;
+}
+
+/******************************** Accordion Form *****************************/
+
+.accordion_connection {
+    display: flex;
+    flex-direction: column;
+
+    padding: 10px;
+}
+
+.accordion_connection form {
+    width: fit-content;
+
+    float: right;
+}
+
+.accordion_connection input {
+    color: #ffffff;
+    background: #0c2240;
+
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px 5px 10px;
+    margin: 5px;
+
+    font-size: 18px;
+
+    cursor: pointer;
+}
